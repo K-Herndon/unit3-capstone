@@ -14,7 +14,8 @@ I chose these values to make the no argument ship a blank slate.
 
 **What is the purpose of your third constructor? Which arguments does it accept?**
 My third constructor only accepts the ship name and length, while other values are set to 0, flase, and null. To me, this represents a ship
-that is out of service at a dock for repairs since it doesn't have a crew or a captain and is not underway.
+that is out of service at a dock for repairs since it doesn't have a crew or a captain and is not underway 
+(though in L'Orient's case, it is exploded and sunk in Aboukir Bay).
 
 **How do you ensure the creation counter increases exactly once per object?**
 I only increased the counter after calling a constructor. For a more universal solution, I suppose I could've make a method to create an
