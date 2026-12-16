@@ -6,7 +6,7 @@ public class Ship{
    private boolean underway;
    private double shipLengthMeters;
    private Leader captain;
-   static int numShips;
+   private static int numShips;
    
    //constructors
    public Ship (){
