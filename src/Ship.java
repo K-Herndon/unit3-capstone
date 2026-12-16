@@ -28,6 +28,7 @@ public class Ship{
    public Ship (String shipName, double shipLengthMeters){
       this.shipName = shipName;
       this.shipLengthMeters = shipLengthMeters;
+      captain = new Leader();
    }
    
    //methods
@@ -70,7 +71,7 @@ public class Ship{
       shipLengthMeters = newShipLength;
    }
    
-   public void setShipCaptain(Leader newCaptain){
+   public void setCaptain(Leader newCaptain){
       captain = newCaptain;
    }
    // to string

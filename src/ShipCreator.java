@@ -19,7 +19,7 @@ public class ShipCreator{
       Ship1.setNumCrew(37085);
       Ship1.setUnderway(true);
       Ship1.setShipLengthMeters(1600.52);
-      Ship1.setShipCaptain(new Leader("Gilad Pellaeon"));
+      Ship1.setCaptain(new Leader("Gilad Pellaeon"));
          
       // getters
       System.out.println(Ship1.getShipName());

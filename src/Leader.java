@@ -2,7 +2,7 @@ public class Leader{
    private String leaderName;
    
    public Leader(){
-      leaderName = null;
+      leaderName = "none";
    }
    
    public Leader(String leaderName){
