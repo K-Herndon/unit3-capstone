@@ -15,6 +15,7 @@ public class Ship{
       underway = false;
       shipLengthMeters = 0.0;
       captain = new Leader();
+      numShips++;
    }
    
    public Ship (String shipName, int numCrew, boolean underway, double shipLengthMeters, Leader captain){
@@ -23,12 +24,14 @@ public class Ship{
       this.underway = underway;
       this.shipLengthMeters = shipLengthMeters;
       this.captain = captain;
+      numShips++;
    }
    
    public Ship (String shipName, double shipLengthMeters){
       this.shipName = shipName;
       this.shipLengthMeters = shipLengthMeters;
       captain = new Leader();
+      numShips++;
    }
    
    //methods
@@ -80,6 +83,7 @@ public class Ship{
                "\nUnderway: " + underway +
                "\nShip Length: " + shipLengthMeters + " meters"+
                "\nCaptain: " + captain + "\n";
+               
                
    }
 

@@ -18,8 +18,7 @@ that is out of service at a dock for repairs since it doesn't have a crew or a c
 (though in L'Orient's case, it is exploded and sunk in Aboukir Bay).
 
 **How do you ensure the creation counter increases exactly once per object?**
-I only increased the counter after calling a constructor. For a more universal solution, I suppose I could've make a method to create an
-new object that also increases the counter.
+I added 1 to the static numShips variable whenever a constructor was called within the constructor and verified accuracy by printing the number of ships.
 
 **What does your tester demonstrate?**
 My tester calls each constructor once, then call's each constructed Ships toString once, then uses all of the setters to set new values for 

@@ -3,11 +3,11 @@ public class ShipCreator{
    
       // constructors
       Ship Ship1 = new Ship();
-      Ship.numShips++;
+
       Ship Ship2 = new Ship("L'Orient", 65.18);
-      Ship.numShips++;
+
       Ship Ship3 = new Ship("HMS Victory", 850, true, 69.34, new Leader("Sir Thomas Hardy"));
-      Ship.numShips++;
+      
       
       // toStrings
       System.out.println(Ship1);
